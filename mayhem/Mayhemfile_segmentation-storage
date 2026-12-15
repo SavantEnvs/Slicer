@@ -1,0 +1,9 @@
+project: savantenvs/Slicer
+target: segmentation-storage
+cmds:
+  - cmd: /mayhem/mayhem/bin/segmentation_storage_fuzzer
+    libfuzzer: true
+    timeout: 5
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/segmentation-storage/testsuite

@@ -1,0 +1,9 @@
+project: savantenvs/Slicer
+target: procedural-color
+cmds:
+  - cmd: /mayhem/mayhem/bin/procedural_color_fuzzer
+    libfuzzer: true
+    timeout: 5
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/procedural-color/testsuite

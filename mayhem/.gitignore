@@ -1,0 +1,4 @@
+build-fuzz/
+build-test/
+bin/
+standalone_main.o

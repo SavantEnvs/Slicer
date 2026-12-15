@@ -1,0 +1,9 @@
+project: savantenvs/Slicer
+target: mrml-scene
+cmds:
+  - cmd: /mayhem/mayhem/bin/mrml_scene_fuzzer
+    libfuzzer: true
+    timeout: 5
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/mrml-scene/testsuite

@@ -1,0 +1,16 @@
+table read=1 rows=10 cols=7
+  col Segment type=string r0=first longName=
+  col TestBool type=bit r0= longName=
+  col TestString type=string r0=one longName=
+  col TestInt type=int r0=-1 longName=
+  col TestDouble type=double r0=0.1 longName=
+  col TestFloat type=float r0=0.1 longName=
+  col SUV type=double r0=-111 longName=
+table write=1
+ctbl read=1 colors=3
+  0 zero 0 0 0 1
+  1 one 1 0.231373 0.0823529 1
+  2 two 0.160784 0.329412 1 1
+scene import=1 nodes=4
+  MyTransform class=vtkMRMLLinearTransformNode
+  MyTable class=vtkMRMLTableNode

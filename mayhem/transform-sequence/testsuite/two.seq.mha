@@ -1,0 +1,25 @@
+ObjectType = Image
+NDims = 3
+AnatomicalOrientation = RAI
+BinaryData = True
+BinaryDataByteOrderMSB = False
+CenterOfRotation = 0 0 0
+CompressedData = False
+DimSize = 1 1 2
+ElementNumberOfChannels = 1
+ElementSpacing = 1 1 1
+Offset = 0 0 0
+TransformMatrix = 1 0 0 0 1 0 0 0 1
+UltrasoundImageOrientation = MFA
+UltrasoundImageType = BRIGHTNESS
+Seq_Frame0000_ImageToProbeTransform = 1 0 0 1 0 1 0 2 0 0 1 3 0 0 0 1
+Seq_Frame0000_ImageToProbeTransformStatus = OK
+Seq_Frame0000_Timestamp = 0.5
+Seq_Frame0000_ImageStatus = OK
+Seq_Frame0001_ImageToProbeTransform = 0 1 0 1 1 0 0 2 0 0 1 3 0 0 0 1
+Seq_Frame0001_ImageToProbeTransformStatus = OK
+Seq_Frame0001_Timestamp = 1.0
+Seq_Frame0001_ImageStatus = OK
+ElementType = MET_UCHAR
+ElementDataFile = LOCAL
+	

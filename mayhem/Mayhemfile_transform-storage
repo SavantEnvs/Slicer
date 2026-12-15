@@ -1,0 +1,9 @@
+project: savantenvs/Slicer
+target: transform-storage
+cmds:
+  - cmd: /mayhem/mayhem/bin/transform_storage_fuzzer
+    libfuzzer: true
+    timeout: 5
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/transform-storage/testsuite
